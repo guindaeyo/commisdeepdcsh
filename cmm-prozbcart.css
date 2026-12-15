@@ -1,0 +1,510 @@
+.cmm-prozbcartier-editorial,
+.cmm-prozbcartier-editorial *{
+    box-sizing:border-box;
+}
+
+.cmm-prozbcartier-editorial{
+    width:100%;
+    max-width:var(--ct-width,750px);
+    margin:20px auto;
+    padding:0;
+    font-family:'Bai Jamjuree',sans-serif;
+    font-size:var(--ct-font-size,13px);
+    font-weight:400;
+    line-height:1.8;
+    color:var(--ct-text);
+    text-align:left;
+    letter-spacing:normal;
+    isolation:isolate;
+    -webkit-font-smoothing:antialiased;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-paper{
+    position:relative;
+    width:100%;
+    min-width:0;
+    padding:35px 28px 22px 0;
+    background:var(--ct-paper);
+    border:1px solid var(--ct-border);
+    box-shadow:0 3px 12px var(--ct-shadow);
+    overflow:hidden;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-top{
+    position:relative;
+    width:100%;
+    margin:0 0 var(--ct-space,170px);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-photo01,
+.cmm-prozbcartier-editorial .cmm-prozbcartier-photo02{
+    display:block;
+    position:relative;
+    aspect-ratio:2/3;
+    overflow:hidden;
+    background:var(--ct-photo-bg);
+    isolation:isolate;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-photo01{
+    width:22%;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-photo01::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    display:block;
+    background-image:var(--ct-photo01);
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:var(--ct-photo01-x,50%) var(--ct-photo01-y,50%);
+    transform:scale(var(--ct-photo01-zoom,1));
+    transform-origin:var(--ct-photo01-x,50%) var(--ct-photo01-y,50%);
+    filter:grayscale(var(--ct-photo01-gray,1));
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-layout{
+    display:grid;
+    grid-template-columns:minmax(0,32fr) minmax(0,39fr) minmax(0,29fr);
+    align-items:stretch;
+    gap:24px;
+    width:100%;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-left{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    min-width:0;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-japanese{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    padding:0 5px 0 13px;
+    gap:16px;
+    color:var(--ct-title);
+    font-family:'Noto Serif JP',serif;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-japanese span{
+    display:block;
+    writing-mode:vertical-rl;
+    text-orientation:upright;
+    font-size:clamp(36px,7vw,66px);
+    font-weight:300;
+    line-height:1;
+    letter-spacing:12px;
+    white-space:nowrap;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-japanese i{
+    flex:0 0 1px;
+    display:block;
+    width:1px;
+    height:170px;
+    background:var(--ct-line);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-left-caption{
+    display:block;
+    width:100%;
+    margin:17px 0 35px;
+    padding:0 12px;
+    text-align:center;
+    font-family:'DM Mono',monospace;
+    font-size:8px;
+    font-weight:300;
+    line-height:1.6;
+    letter-spacing:1.3px;
+    color:var(--ct-subtext);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-photo02{
+    width:74%;
+    margin-top:auto;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-photo02::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    display:block;
+    background-image:var(--ct-photo02);
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:var(--ct-photo02-x,50%) var(--ct-photo02-y,50%);
+    transform:scale(var(--ct-photo02-zoom,1));
+    transform-origin:var(--ct-photo02-x,50%) var(--ct-photo02-y,50%);
+    filter:grayscale(var(--ct-photo02-gray,1));
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-photo-caption{
+    width:74%;
+    padding:8px 4px 0;
+    font-family:'DM Mono',monospace;
+    font-size:7px;
+    line-height:1.5;
+    letter-spacing:1px;
+    text-align:center;
+    color:var(--ct-subtext);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-middle{
+    position:relative;
+    min-width:0;
+    padding:0;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-section{
+    width:100%;
+    margin:0 0 28px;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-section:last-child{
+    margin-bottom:0;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-heading{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:0 0 10px;
+    margin-bottom:12px;
+    border-bottom:1px solid var(--ct-line);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-heading small{
+    font-family:'DM Mono','Noto Serif JP',monospace;
+    font-size:9px;
+    line-height:1.5;
+    font-weight:400;
+    letter-spacing:1px;
+    color:var(--ct-subtext);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-heading span{
+    font-family:'Cormorant Garamond',serif;
+    font-size:28px;
+    font-weight:500;
+    line-height:1.2;
+    color:var(--ct-title);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-content{
+    display:block;
+    width:100%;
+    min-width:0;
+    font-family:'Bai Jamjuree',sans-serif;
+    font-size:var(--ct-font-size,13px);
+    line-height:1.3;
+    font-weight:400;
+    color:var(--ct-text);
+    text-align:justify;
+    text-justify:inter-word;
+    overflow-wrap:anywhere;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-right{
+    display:flex;
+    flex-direction:column;
+    min-width:0;
+    align-items:stretch;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-vertical{
+    display:flex;
+    flex-direction:row;
+    align-items:flex-start;
+    justify-content:flex-end;
+    gap:12px;
+    width:100%;
+    min-height:210px;
+    margin-bottom:30px;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-vertical-en{
+    display:block;
+    writing-mode:vertical-rl;
+    text-orientation:mixed;
+    font-family:'DM Mono',monospace;
+    font-weight:400;
+    font-size:8px;
+    line-height:1.5;
+    letter-spacing:1.2px;
+    color:var(--ct-subtext);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-vertical-jp{
+    display:block;
+    writing-mode:vertical-rl;
+    text-orientation:mixed;
+    font-family:'Noto Serif JP',serif;
+    font-size:18px;
+    font-weight:400;
+    line-height:1.2;
+    letter-spacing:5px;
+    color:var(--ct-title);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-date{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:flex-start;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:22px;
+    color:var(--ct-title);
+    font-family:'Cormorant Garamond',serif;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-date span{
+    font-size:32px;
+    line-height:1;
+    font-weight:400;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-date i{
+    display:block;
+    width:1px;
+    height:32px;
+    margin:0 4px;
+    background:var(--ct-line);
+    transform:rotate(35deg);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-date small{
+    display:block;
+    width:100%;
+    font-family:'DM Mono',monospace;
+    font-size:9px;
+    line-height:1.5;
+    letter-spacing:3px;
+    color:var(--ct-subtext);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-info-title{
+    display:block;
+    padding-bottom:8px;
+    margin-bottom:13px;
+    border-bottom:1px solid var(--ct-line);
+    font-family:'Cormorant Garamond',serif;
+    font-size:21px;
+    line-height:1.1;
+    font-weight:500;
+    color:var(--ct-title);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-info{
+    display:flex;
+    flex-direction:column;
+    gap:11px;
+    width:100%;
+    min-width:0;
+    font-family:'Bai Jamjuree',sans-serif;
+    font-size:11px;
+    line-height:1;
+    color:var(--ct-text);
+    overflow-wrap:anywhere;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-info>div{
+    display:block;
+    margin:0;
+    padding:0;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-info small{
+    display:block;
+    margin-bottom:2px;
+    font-family:'DM Mono',monospace;
+    font-size:8px;
+    font-weight:400;
+    line-height:1.3;
+    letter-spacing:.7px;
+    color:var(--ct-subtext);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:25px 0 0 18px;
+    padding-top:12px;
+    border-top:1px solid var(--ct-line);
+    font-family:'DM Mono','Noto Serif JP',monospace;
+    font-size:8px;
+    line-height:1.5;
+    letter-spacing:1px;
+    color:var(--ct-subtext);
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-credit{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    height:10px;
+    margin:5px auto 0;
+    padding:0;
+    background:transparent;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-credit span{
+    display:block;
+    width:11px;
+    height:10px;
+    overflow:hidden;
+    white-space:nowrap;
+    color:#999999!important;
+    font-family:Arial,sans-serif;
+    font-size:7px;
+    font-weight:400;
+    line-height:10px;
+    letter-spacing:.7px;
+    text-align:left;
+    font-style:italic;
+    cursor:help;
+    user-select:none;
+    -webkit-user-select:none;
+    transition:width .35s ease;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-credit span::before{
+    content:"✦ deepdeepsleepfranklin";
+    display:block;
+    color:#999999!important;
+}
+
+.cmm-prozbcartier-editorial .cmm-prozbcartier-credit span:hover{
+    width:110px;
+    color:#999999!important;
+}
+
+@media(max-width:700px){
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-paper{
+        padding:25px 20px 18px 0;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-layout{
+        gap:15px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-japanese{
+        gap:10px;
+        padding-left:10px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-japanese span{
+        font-size:clamp(32px,8vw,56px);
+        letter-spacing:8px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-japanese i{
+        height:135px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-heading span{
+        font-size:25px;
+    }
+}
+
+@media(max-width:520px){
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-paper{
+        padding:20px 16px 16px 0;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-top{
+        margin-bottom:calc(var(--ct-space,170px) * .5);
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-photo01{
+        width:30%;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-layout{
+        grid-template-columns:minmax(0,33fr) minmax(0,67fr);
+        gap:16px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-japanese{
+        gap:6px;
+        padding-left:5px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-japanese span{
+        font-size:clamp(25px,8vw,40px);
+        letter-spacing:7px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-japanese i{
+        height:95px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-left-caption{
+        font-size:6px;
+        letter-spacing:.5px;
+        padding:0 5px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-photo02{
+        width:90%;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-photo-caption{
+        width:90%;
+        font-size:6px;
+        letter-spacing:.3px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-right{
+        grid-column:1/-1;
+        display:grid;
+        grid-template-columns:minmax(0,30fr) minmax(0,70fr);
+        column-gap:18px;
+        padding:20px 0 0 16px;
+        margin-top:10px;
+        border-top:1px solid var(--ct-line);
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-vertical{
+        grid-column:1;
+        grid-row:1/4;
+        min-height:0;
+        margin:0;
+        justify-content:center;
+        gap:8px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-vertical-en{
+        font-size:7px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-vertical-jp{
+        font-size:16px;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-date,
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-info-title,
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-info{
+        grid-column:2;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-content{
+        font-size:var(--ct-font-size,13px);
+        line-height:1.85;
+    }
+
+    .cmm-prozbcartier-editorial .cmm-prozbcartier-bottom{
+        font-size:7px;
+        letter-spacing:.5px;
+        margin-left:16px;
+    }
+}
