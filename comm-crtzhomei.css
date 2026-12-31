@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+.ddscreo-editorial,
+.ddscreo-editorial *{
+    box-sizing:border-box;
+}
+
+.ddscreo-editorial{
+    position:relative;
+    isolation:isolate;
+    container-type:inline-size;
+    width:100%;
+    max-width:var(--ed-width);
+    margin:0 auto;
+    padding:clamp(12px,3vw,32px);
+    background:var(--ed-paper);
+    color:var(--ed-text);
+    font-family:'Bai Jamjuree',sans-serif;
+    font-size:var(--ed-text-size);
+    line-height:1.85;
+    overflow-wrap:anywhere;
+}
+
+.ddscreo-editorial-photo{
+    position:relative;
+    display:block;
+    width:100%;
+    height:auto;
+    background:var(--ed-photo);
+    overflow:hidden;
+    line-height:0;
+}
+
+.ddscreo-editorial-photo img{
+    position:relative;
+    display:block;
+    width:100%!important;
+    height:auto!important;
+    max-width:none!important;
+    max-height:none!important;
+    object-fit:contain;
+    object-position:center;
+    transform:translate(var(--ed-x),var(--ed-y)) scale(var(--ed-zoom));
+    transform-origin:center center;
+    margin:0;
+    padding:0;
+    border:0;
+}
+
+.ddscreo-editorial-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:16px;
+    width:100%;
+    min-height:190px;
+    padding-top:18px;
+}
+
+.ddscreo-editorial-left{
+    align-self:flex-start;
+    width:var(--ed-copy-width);
+    min-width:0;
+}
+
+.ddscreo-editorial-topic{
+    margin:0 0 8px;
+    color:var(--ed-title);
+    font-family:'Cormorant Garamond',serif;
+    font-size:var(--ed-title-size);
+    font-weight:500;
+    line-height:1.15;
+    letter-spacing:1px;
+    text-align:left;
+    overflow-wrap:anywhere;
+}
+
+.ddscreo-editorial-text{
+    width:100%;
+    margin:0;
+    padding:0;
+    border:0;
+    color:var(--ed-text);
+    font-family:'Bai Jamjuree',sans-serif;
+    font-size:var(--ed-text-size);
+    font-weight:400;
+    line-height:1.3;
+    text-align:left;
+    overflow-wrap:anywhere;
+}
+
+.ddscreo-editorial-mark{
+    flex-shrink:0;
+    margin-left:auto;
+    color:var(--ed-mark);
+    font-family:'DM Mono',monospace;
+    font-size:var(--ed-mark-size);
+    font-weight:400;
+    line-height:1;
+    letter-spacing:1px;
+    text-align:right;
+}
+
+.ddscreo-editorial + .ddscreo-credit{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:max-content;
+    max-width:100%;
+    height:12px;
+    margin:5px auto 0!important;
+    padding:0;
+    color:#999999!important;
+    font-family:'DM Mono',monospace;
+    font-size:8px;
+    font-weight:400;
+    line-height:12px;
+    letter-spacing:.2px;
+    white-space:nowrap;
+    cursor:default;
+}
+
+.ddscreo-editorial + .ddscreo-credit::before{
+    content:'✦';
+    display:block;
+    flex-shrink:0;
+    color:#999999!important;
+}
+
+.ddscreo-editorial + .ddscreo-credit::after{
+    content:'deepdeepsleepfranklin';
+    display:block;
+    max-width:0;
+    margin-left:0;
+    opacity:0;
+    overflow:hidden;
+    color:#999999!important;
+    white-space:nowrap;
+    transition:max-width .55s ease,opacity .35s ease,margin-left .35s ease;
+}
+
+.ddscreo-editorial + .ddscreo-credit:hover::after{
+    max-width:180px;
+    margin-left:5px;
+    opacity:1;
+}
+
+@container (max-width:650px){
+    .ddscreo-editorial-bottom{
+        min-height:160px;
+        padding-top:14px;
+        gap:12px;
+    }
+
+    .ddscreo-editorial-left{
+        width:max(55%,var(--ed-copy-width));
+    }
+}
+
+@container (max-width:450px){
+    .ddscreo-editorial-bottom{
+        min-height:110px;
+        padding-top:10px;
+        gap:10px;
+    }
+
+    .ddscreo-editorial-left{
+        width:max(70%,var(--ed-copy-width));
+    }
+
+    .ddscreo-editorial-topic{
+        margin-bottom:5px;
+        font-size:calc(var(--ed-title-size) * .85);
+    }
+
+    .ddscreo-editorial-text{
+        font-size:var(--ed-text-size);
+        line-height:1.5;
+    }
+
+    .ddscreo-editorial-mark{
+        font-size:calc(var(--ed-mark-size) * .85);
+    }
+}
+
+@media screen and (max-width:480px){
+    .ddscreo-editorial{
+        padding:10px;
+    }
+}
