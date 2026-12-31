@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600&family=DM+Mono:wght@400;500&family=Urbanist:wght@400;500;600;700&display=swap');
 
 .addsh-crzho5,
 .addsh-crzho5 *{
@@ -64,9 +64,9 @@
 }
 
 .addsh-crzho5-topic{
-    margin:0 0 8px;
+    margin:0 0 2px;
     color:var(--ed-title);
-    font-family:'Cormorant Garamond',serif;
+    font-family:'Urbanist',sans-serif;
     font-size:var(--ed-title-size);
     font-weight:500;
     line-height:1.15;
@@ -93,7 +93,7 @@
     flex-shrink:0;
     margin-left:auto;
     color:var(--ed-mark);
-    font-family:'DM Mono',monospace;
+    font-family:'Urbanist',sans-serif;
     font-size:var(--ed-mark-size);
     font-weight:400;
     line-height:1;
