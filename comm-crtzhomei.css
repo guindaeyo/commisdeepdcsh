@@ -26,19 +26,21 @@
     display:block;
     width:100%;
     height:auto;
+    aspect-ratio:9000 / 2607;
     background:var(--ed-photo);
     overflow:hidden;
     line-height:0;
 }
 
 .addsh-crzho5-photo img{
-    position:relative;
+    position:absolute;
     display:block;
+    inset:0;
     width:100%!important;
-    height:auto!important;
+    height:100%!important;
     max-width:none!important;
     max-height:none!important;
-    object-fit:contain;
+    object-fit:cover;
     object-position:center;
     transform:translate(var(--ed-x),var(--ed-y)) scale(var(--ed-zoom));
     transform-origin:center center;
@@ -64,7 +66,7 @@
 }
 
 .addsh-crzho5-topic{
-    margin:0 0 2px;
+    margin:0 0 8px;
     color:var(--ed-title);
     font-family:'Urbanist',sans-serif;
     font-size:var(--ed-title-size);
